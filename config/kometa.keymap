@@ -75,7 +75,6 @@
             compatible = "zmk,behavior-tap-dance";
             label = "BUY_MOLOTOV";
             #binding-cells = <0>;
-            tapping-term-ms = <150>;
             bindings = <&kp Z>, <&kp LEFT_ARROW>;
         };
 
@@ -83,7 +82,6 @@
             compatible = "zmk,behavior-tap-dance";
             label = "BUY_SMOKE";
             #binding-cells = <0>;
-            tapping-term-ms = <150>;
             bindings = <&kp X>, <&kp RIGHT>;
         };
 
@@ -91,7 +89,6 @@
             compatible = "zmk,behavior-tap-dance";
             label = "BUY_FLASHBANG";
             #binding-cells = <0>;
-            tapping-term-ms = <150>;
             bindings = <&kp C>, <&kp UP_ARROW>;
         };
 
@@ -99,7 +96,6 @@
             compatible = "zmk,behavior-tap-dance";
             label = "BUY_HE";
             #binding-cells = <0>;
-            tapping-term-ms = <150>;
             bindings = <&kp V>, <&kp DOWN>;
         };
 
