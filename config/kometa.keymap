@@ -10,6 +10,20 @@
             bindings = <&kp Q &kp Q>;
             label = "DOUBLE_Q";
         };
+
+        t_side: t_side {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp T &kp EXCL &kp T &kp ENTER>;
+            label = "T_SIDE";
+        };
+
+        ct_side: ct_side {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp T &kp EXCL &kp C &kp T &kp ENTER>;
+            label = "CT_SIDE";
+        };
     };
 
     combos {
@@ -43,6 +57,16 @@
         win_d {
             bindings = <&kp LG(D)>;
             key-positions = <25 5>;
+        };
+
+        t_side {
+            bindings = <&none>;
+            key-positions = <1 2>;
+        };
+
+        ct_side {
+            bindings = <&ct_side>;
+            key-positions = <13 14>;
         };
     };
 
