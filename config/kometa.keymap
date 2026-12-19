@@ -30,22 +30,22 @@
         compatible = "zmk,combos";
 
         f1 {
-            bindings = <&none>;
+            bindings = <&kp F1>;
             key-positions = <1 5>;
         };
 
         f2 {
-            bindings = <&none>;
+            bindings = <&kp F2>;
             key-positions = <17 1>;
         };
 
         f8 {
-            bindings = <&none>;
+            bindings = <&kp F8>;
             key-positions = <13 5>;
         };
 
         f10 {
-            bindings = <&none>;
+            bindings = <&kp F10>;
             key-positions = <13 17>;
         };
 
