@@ -60,13 +60,13 @@
         };
 
         t_side {
-            bindings = <&none>;
-            key-positions = <1 2>;
+            bindings = <&t_side>;
+            key-positions = <25 26>;
         };
 
         ct_side {
             bindings = <&ct_side>;
-            key-positions = <13 14>;
+            key-positions = <28 29>;
         };
     };
 
