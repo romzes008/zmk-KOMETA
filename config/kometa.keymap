@@ -14,14 +14,14 @@
         t_side: t_side {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp EXCL &kp T &kp ENTER>;
+            bindings = <&kp Y &kp EXCL &kp T &kp ENTER>;
             label = "T_SIDE";
         };
 
         ct_side: ct_side {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp T &kp EXCL &kp C &kp T &kp ENTER>;
+            bindings = <&kp Y &kp EXCL &kp C &kp T &kp ENTER>;
             label = "CT_SIDE";
         };
     };
