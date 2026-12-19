@@ -24,13 +24,6 @@
             bindings = <&kp Y &kp EXCL &kp C &kp T &kp ENTER>;
             label = "CT_SIDE";
         };
-
-        new_macro: new_macro {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&none>;
-            label = "NEW_MACRO";
-        };
     };
 
     combos {
@@ -109,6 +102,20 @@
             tapping-term-ms = <150>;
             bindings = <&kp V>, <&kp DOWN>;
         };
+
+        use_or_buymenu: use_or_buymenu {
+            compatible = "zmk,behavior-tap-dance";
+            label = "USE_OR_BUYMENU";
+            #binding-cells = <0>;
+            bindings = <&kp E>, <&kp B>;
+        };
+
+        tag_or_esc: tag_or_esc {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TAG_OR_ESC";
+            #binding-cells = <0>;
+            bindings = <&mkp MB5>, <&kp ESCAPE>;
+        };
     };
 
     keymap {
@@ -116,10 +123,10 @@
 
         CS2_BASE {
             bindings = <
-&mkp MB5        &kp TAB  &kp F         &kp W         &kp E           &kp ESCAPE    &none  &none  &none  &none  &none  &none
-&kp LEFT_SHIFT  &kp Q    &kp A         &kp S         &kp D           &kp R         &none  &none  &none  &none  &none  &none
-&kp LCTRL       &kp B    &buy_molotov  &buy_smoke    &buy_flashbang  &buy_he       &none  &none  &none  &none  &none  &none
-                                       &kp NUMBER_3  &lt 1 NUMBER_2  &kp NUMBER_1  &none  &none  &none
+&tag_or_esc     &kp TAB  &kp F         &kp W         &use_or_buymenu  &kp G         &none  &none  &none  &none  &none  &none
+&kp LEFT_SHIFT  &kp Q    &kp A         &kp S         &kp D            &kp R         &none  &none  &none  &none  &none  &none
+&kp LCTRL       &kp B    &buy_molotov  &buy_smoke    &buy_flashbang   &buy_he       &none  &none  &none  &none  &none  &none
+                                       &kp NUMBER_3  &lt 1 NUMBER_2   &kp NUMBER_1  &none  &none  &none
             >;
         };
 
