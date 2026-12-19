@@ -34,6 +34,16 @@
             bindings = <&none>;
             key-positions = <13 17>;
         };
+
+        task_manager {
+            bindings = <&kp LC(LS(DELETE))>;
+            key-positions = <25 17>;
+        };
+
+        win_d {
+            bindings = <&kp LG(D)>;
+            key-positions = <25 5>;
+        };
     };
 
     keymap {
