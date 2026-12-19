@@ -41,7 +41,7 @@
 
         CS2_BASE {
             bindings = <
-&kp F8          &kp TAB    &kp R  &kp W         &kp E           &kp ESCAPE    &none  &none  &none  &none  &none  &none
+&mkp MB5        &kp TAB    &kp R  &kp W         &kp E           &kp ESCAPE    &none  &none  &none  &none  &none  &none
 &kp LEFT_SHIFT  &double_q  &kp A  &kp S         &kp D           &kp F         &none  &none  &none  &none  &none  &none
 &kp LCTRL       &kp B      &kp Z  &kp X         &kp C           &kp V         &none  &none  &none  &none  &none  &none
                                   &kp NUMBER_1  &lt 1 NUMBER_2  &kp NUMBER_3  &none  &none  &none
