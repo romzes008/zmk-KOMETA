@@ -24,6 +24,13 @@
             bindings = <&kp Y &kp EXCL &kp C &kp T &kp ENTER>;
             label = "CT_SIDE";
         };
+
+        new_macro: new_macro {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&none>;
+            label = "NEW_MACRO";
+        };
     };
 
     combos {
@@ -70,15 +77,49 @@
         };
     };
 
+    behaviors {
+        buy_molotov: buy_molotov {
+            compatible = "zmk,behavior-tap-dance";
+            label = "BUY_MOLOTOV";
+            #binding-cells = <0>;
+            tapping-term-ms = <150>;
+            bindings = <&kp Z>, <&kp LEFT_ARROW>;
+        };
+
+        buy_smoke: buy_smoke {
+            compatible = "zmk,behavior-tap-dance";
+            label = "BUY_SMOKE";
+            #binding-cells = <0>;
+            tapping-term-ms = <150>;
+            bindings = <&kp X>, <&kp RIGHT>;
+        };
+
+        buy_flashbang: buy_flashbang {
+            compatible = "zmk,behavior-tap-dance";
+            label = "BUY_FLASHBANG";
+            #binding-cells = <0>;
+            tapping-term-ms = <150>;
+            bindings = <&kp C>, <&kp UP_ARROW>;
+        };
+
+        buy_he: buy_he {
+            compatible = "zmk,behavior-tap-dance";
+            label = "BUY_HE";
+            #binding-cells = <0>;
+            tapping-term-ms = <150>;
+            bindings = <&kp V>, <&kp DOWN>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
         CS2_BASE {
             bindings = <
-&mkp MB5        &kp TAB  &kp F  &kp W         &kp E           &kp ESCAPE    &none  &none  &none  &none  &none  &none
-&kp LEFT_SHIFT  &kp Q    &kp A  &kp S         &kp D           &kp R         &none  &none  &none  &none  &none  &none
-&kp LCTRL       &kp B    &kp Z  &kp X         &kp C           &kp V         &none  &none  &none  &none  &none  &none
-                                &kp NUMBER_3  &lt 1 NUMBER_2  &kp NUMBER_1  &none  &none  &none
+&mkp MB5        &kp TAB  &kp F         &kp W         &kp E           &kp ESCAPE    &none  &none  &none  &none  &none  &none
+&kp LEFT_SHIFT  &kp Q    &kp A         &kp S         &kp D           &kp R         &none  &none  &none  &none  &none  &none
+&kp LCTRL       &kp B    &buy_molotov  &buy_smoke    &buy_flashbang  &buy_he       &none  &none  &none  &none  &none  &none
+                                       &kp NUMBER_3  &lt 1 NUMBER_2  &kp NUMBER_1  &none  &none  &none
             >;
         };
 
