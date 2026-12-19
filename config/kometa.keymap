@@ -50,7 +50,7 @@
         };
 
         task_manager {
-            bindings = <&kp LC(LS(DELETE))>;
+            bindings = <&kp LC(LA(DELETE))>;
             key-positions = <25 17>;
         };
 
