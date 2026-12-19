@@ -213,28 +213,19 @@
 
         CS2_BASE {
             bindings = <
-&kp NUMBER_1  &kp TAB    &kp R  &kp W             &kp E           &kp ESCAPE  &none      &none  &none  &none  &none  &none
-&kp NUMBER_2  &double_q  &kp A  &kp S             &kp D           &kp F       &none      &none  &none  &none  &none  &none
-&kp NUMBER_3  &kp B      &kp Z  &kp X             &kp C           &kp V       &none      &none  &none  &none  &none  &none
-                                &kp LEFT_CONTROL  &kp LEFT_SHIFT  &kp SPACE   &kp LG(D)  &none  &none
+&kp NUMBER_1    &kp TAB    &kp R  &kp W             &kp E           &kp ESCAPE  &none      &none  &none  &none  &none  &none
+&lt 7 NUMBER_2  &double_q  &kp A  &kp S             &kp D           &kp F       &none      &none  &none  &none  &none  &none
+&lt 0 NUMBER_3  &kp B      &kp Z  &kp X             &kp C           &kp V       &none      &none  &none  &none  &none  &none
+                                  &kp LEFT_CONTROL  &kp LEFT_SHIFT  &kp SPACE   &kp LG(D)  &none  &none
             >;
         };
 
         CS2_BUYMENU1 {
             bindings = <
-&tog 8           &none            &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_MINUS  &none  &none  &none  &none  &none  &none
+&mkp MB5         &kp ENTER        &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_MINUS  &none  &none  &none  &none  &none  &none
 &kp KP_SLASH     &kp KP_MULTIPLY  &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp KP_PLUS   &none  &none  &none  &none  &none  &none
-&kp KP_NUMBER_0  &kp KP_DOT       &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_ENTER  &none  &none  &none  &none  &none  &none
-                                                   &none            &none            &none         &none  &none  &none
-            >;
-        };
-
-        CS_BUYMENU2 {
-            bindings = <
-&tog 8  &none  &none           &kp UP_ARROW    &none            &none  &none  &none  &none  &none  &none  &none
-&none   &none  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &none  &none  &none  &none  &none  &none  &none
-&none   &none  &none           &none           &none            &none  &none  &none  &none  &none  &none  &none
-                               &none           &none            &none  &none  &none  &none
+&kp KP_NUMBER_0  &kp KP_DOT       &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp UP_ARROW  &none  &none  &none  &none  &none  &none
+                                                   &kp LEFT         &kp DOWN         &kp RIGHT     &none  &none  &none
             >;
         };
     };
